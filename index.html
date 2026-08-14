@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PureCast Receiver</title>
+    <!-- Google Cast SDK -->
+    <script src="https://www.gstatic.com/cast/sdk/receiver/v3/cast_receiver.js"></script>
+    <style>
+        body {
+            background-color: black;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            color: white;
+            font-family: sans-serif;
+        }
+        #status-overlay {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 100;
+            background: rgba(0,0,0,0.5);
+            padding: 10px;
+            font-size: 14px;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="status-overlay">PureCast Receiver Active</div>
+    
+    <script src="receiver.js"></script>
+    <script>
+        // Initialize the CastReceiver
+        const context = cast.framework.CastReceiverContext.getInstance();
+        
+        // The Receiver application starts automatically via the SDK.
+        // Our logic in receiver.js will handle the metadata events.
+    </script>
+</body>
+</html>
